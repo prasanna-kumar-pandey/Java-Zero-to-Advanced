@@ -1,3 +1,5 @@
+![Java course banner](images/banner.png)
+
 # ☕ Java: Zero to Advanced (Day-wise)
 
 **118 days · 354 source files**
@@ -27,6 +29,8 @@ Some files contain lines like these (they are normal comments):
 Every program in this repo was compiled with `javac -Xlint:all` on JDK 21 (zero warnings, except two examples that show a compiler warning on purpose) and run with its sample input. Programs that show an error on purpose say so in a comment. The JDBC example needs a database driver JAR, and the JUnit test, `pom.xml` and `build.gradle.kts` files are meant for Maven or Gradle.
 
 ## 🎯 Phases
+
+![How the days are spread across topics](images/roadmap.png)
 
 | Phase | What you learn |
 |-------|----------------|
